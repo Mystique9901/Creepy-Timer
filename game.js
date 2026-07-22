@@ -33,10 +33,14 @@ function starting() {
      
     if(isRunning){
         return;
-        console.log("already started.")
+        console.log("already started."); 
+        
     }
+    
 
     ToSeconds(); 
+
+    
  
         timer = setInterval(()=> {
 
@@ -47,10 +51,16 @@ function starting() {
                 clearInterval(timer); 
 
                 console.log("finish"); 
-                alert("Congration.."); 
+                alert("Congratulation...."); 
             }; 
 
             updateUI(timeleft); 
+
+            if(timeleft ===0 ){
+        return; 
+            }
+
+            
         }, 
         1000
     )
@@ -69,6 +79,8 @@ function end(){
     console.log("stopping"); 
     clearInterval(timer); 
     timer = null ; 
+    minuteCon.value =""; 
+    secondCon.value ="";
 
     isRunning = false; 
 }
