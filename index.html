@@ -4,16 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Podomoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="main">
         <h2>Podomoro Timer</h2>
-        <div class="timeBox"> <input type="number" name="" id="minutes" placeholder="00"> : <input type="number" name="" id="seconds" placeholder="00"></div>
+        <div class="timeBox"> <input type="text" name="" id="minutes" placeholder="00" inputmode="numeric" pattern="[0-9]*"> : <input type="text" name="" id="seconds" placeholder="00" inputmode="numeric" pattern="[0-9]*"></div>
       
         <div class="btns">
-            <div class="start" id="start" onclick="starting()">Start</div>
-            <div class="pause" id="pause" onclick="pause()">Pause</div>
-            <div class="end" id="end" onclick="end()">End</div>
+            <div class="start btn" id="start" onclick="starting()">Start</div>
+            <div class="pause btn" id="pause" onclick="pause()">Pause</div>
+            <div class="end btn" id="end" onclick="end()">End</div>
         </div>
     </div>
 

@@ -18,34 +18,36 @@ function updateUI (seconds){
 
 
 function ToSeconds(){
-    let minute = minuteCon.value ;
-    let second = secondCon.value; 
+    let minute = Number(minuteCon.value) ;
+    let second = Number(secondCon.value);
     let toseconds = (minute * 60) + second ;  
-    
     timeleft = toseconds ; 
-    console.log(timeleft); 
+    
+ console.log(timeleft); 
+ 
 }
 
 
-function starting(){
-    if (isRunning){
-        return; 
+function starting() {
+    console.log("intervalbing"); 
+     
+    if(isRunning){
+        return;
+        console.log("already started.")
     }
-    console.log("starting"); 
-    isRunning = true;  
+
     ToSeconds(); 
-    timer = setInterval(
-        ()=> {
-            console.log("intervaling"); 
-           
+ 
+        timer = setInterval(()=> {
 
-
+            
             timeleft-- ; 
             console.log(timeleft); 
-
             if(timeleft === 0 ){
                 clearInterval(timer); 
+
                 console.log("finish"); 
+                alert("Congration.."); 
             }; 
 
             updateUI(timeleft); 
@@ -67,5 +69,6 @@ function end(){
     console.log("stopping"); 
     clearInterval(timer); 
     timer = null ; 
+
     isRunning = false; 
 }
