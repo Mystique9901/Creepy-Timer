@@ -67,3 +67,26 @@ input {
     box-shadow: 0 0 10px #700;
 }
 
+.text {
+    color: red ; 
+    text-decoration: none;
+    font-size: 3em;
+    font-family: "Creepster", system-ui;
+    animation: textAni 3s ease forwards; 
+    text-align: center;
+}
+
+
+@keyframes textAni {
+    0% {
+        opacity: 0.00;
+    }
+
+    30%{
+        opacity: 0.05;
+    }
+
+    60%{
+        opacity: 1;
+    }
+}
